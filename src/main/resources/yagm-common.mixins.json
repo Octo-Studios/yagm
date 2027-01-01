@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "it.hurts.sskirillss.yagm.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "client": [
+    "AbstractClientPlayerMixin"
+  ],
+  "mixins": [
+    "compat.requiem.ReliableRequiemDeathDropsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
